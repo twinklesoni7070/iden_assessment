@@ -1,0 +1,7 @@
+Respected Sir/Ma'am,
+
+I am Geetanjali Soni. I have implemented this automation script using playwright. While implementing this I learned lot of new concepts and faced issues related to slowness , pagination and session maintenance.
+I learned and successfully fixed most of the issues and successfully extracted the required data into JSON format. But due to slowness in extraction I was not able to extract the complete 4070 datas. The code is sufficient enough to extract the data till the end and upto the last pagination. But due to time limitations I could only extract 260 data in JSON file.
+I can improve this code to enhance its efficiency and accuracy going forward.
+
+Thanks
